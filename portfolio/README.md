@@ -2,7 +2,7 @@
 
 ## Live portfolio
 
-[Open the portfolio](https://abhishek62010.github.io/)
+[Open the portfolio](https://abhishek62010.github.io/Web-Portfolio/)
 
 A responsive personal portfolio featuring application support and implementation work, skills, projects, career journey, certificates, and contact details.
 
